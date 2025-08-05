@@ -1,0 +1,15 @@
+[package]
+name = "pandu"
+version = "1.0.0"
+authors = []
+
+[addresses]
+dhanesh = "0x5558c3b7cb52614e8057a05ae63fa4808d1f60812037f7dd5b3a43d3b2dbb884"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
